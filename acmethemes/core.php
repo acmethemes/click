@@ -133,7 +133,7 @@ function click_scripts() {
         ));
     }
     /*custom-js*/
-    wp_enqueue_script('click-custom', get_template_directory_uri() . '/assets/js/click-custom.js', array('jquery'), '1.0.1', 1);
+    wp_enqueue_script('click-custom', get_template_directory_uri() . '/assets/js/click-custom.js', array('jquery'), wp_get_theme()->get('Version'), 1);
     global $wp_query;
     $paged = ( get_query_var( 'paged' ) > 1 ) ? get_query_var( 'paged' ) : 1;
     $max_num_pages = $wp_query->max_num_pages;
