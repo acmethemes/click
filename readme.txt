@@ -74,15 +74,6 @@ Source: https://github.com/justintadlock/breadcrumb-trail
 
 
 == Screenshots ==
-https://pixabay.com/en/dress-girl-beautiful-woman-hands-864107/
-https://pixabay.com/en/guess-attic-girl-woman-pretty-hair-837156/
-https://pixabay.com/en/marilyn-monroe-actress-fashion-399192/
-https://pixabay.com/en/girl-fashion-leather-jacket-black-996811/
-https://pixabay.com/en/girl-rustic-grass-meadow-green-1327774/
-https://pixabay.com/en/adventure-friends-young-hipster-842584/
-https://pixabay.com/en/camera-girl-grass-photography-583666/
-https://pixabay.com/en/travel-travel-adventure-adventure-1233762/
-https://pixabay.com/en/woman-photo-taking-picture-642118/
 
 Other Images:
 no-image-690-400.jpg self created GPLv2
