@@ -4,6 +4,7 @@ jQuery(document).ready(function($) {
         image_path = click_ajax.image_path;
 
     jQuery(function($){
+        if (slides && slides.length && $('#click-supersised').length) {
         $.supersized({
             // Functionality
             slideshow               :   1,			// Slideshow on/off
@@ -39,6 +40,7 @@ jQuery(document).ready(function($) {
             progress_bar			:	1,			// Timer for each slide
             mouse_scrub				:	0
         });
+        }
     });
     /*slider end*/
 
